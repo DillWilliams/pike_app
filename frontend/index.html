@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>PIKE Portal Login</title>
+    <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+
+<header>Pi Kappa Alpha – Beta Delta Chapter Portal</header>
+
+<nav>
+    <a href="/">Login</a>
+    <a href="/dashboard">Dashboard</a>
+    <a href="/events">Events</a>
+    <a href="/attendance-page">Attendance</a>
+    <a href="/points">Points</a>
+</nav>
+
+<div class="content login-container">
+    <h2>Pike Member Login</h2>
+    <p class="subtitle">Welcome to the portal for tracking events, attendance, and pikes points.</p>
+
+    <form onsubmit="event.preventDefault(); window.location.href='/dashboard';">
+        <label>Email</label>
+        <input type="email" placeholder="unm.edu email">
+
+        <label>Password</label>
+        <input type="password" placeholder="">
+
+        <button type="submit">Enter Dashboard</button>
+    </form>
+</div>
+
+</body>
+</html>

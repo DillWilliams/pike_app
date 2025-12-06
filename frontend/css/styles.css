@@ -1,0 +1,127 @@
+/* Global */
+body {
+    background-color: #8B0000; /* garnet */
+    color: black;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* Header */
+header {
+    background-color: #660000;
+    color: black;
+    padding: 20px;
+    text-align: center;
+    font-size: 26px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+/* Navigation */
+nav {
+    background-color: #4d0000;
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    padding: 10px 0;
+}
+
+nav a {
+    color: black;
+    background-color: #b30000;
+    padding: 8px 16px;
+    border-radius: 999px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+nav a:hover {
+    background-color: #ff4444;
+    color: black;
+}
+
+/* Main content card */
+.content {
+    max-width: 700px;
+    margin: 40px auto;
+    background-color: #ffffffee;
+    padding: 24px 28px;
+    border-radius: 14px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
+}
+
+/* Headings and text */
+h2, h3 {
+    margin-top: 0;
+    text-align: center;
+}
+
+.subtitle {
+    text-align: center;
+    margin-bottom: 10px;
+    font-size: 14px;
+    opacity: 0.9;
+}
+
+/* Forms */
+label {
+    display: block;
+    margin-top: 12px;
+    font-weight: bold;
+}
+
+input, textarea, select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 6px;
+    margin-bottom: 16px;
+    border-radius: 8px;
+    border: 1px solid #660000;
+    font-size: 14px;
+}
+
+/* Buttons */
+button {
+    width: 100%;
+    padding: 12px;
+    background-color: #b30000;
+    color: black;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 999px;
+    border: none;
+    cursor: pointer;
+    margin-top: 8px;
+}
+
+button:hover {
+    background-color: #ff4444;
+}
+
+/* Tables */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 12px;
+    background-color: white;
+}
+
+th, td {
+    padding: 10px;
+    border: 1px solid #660000;
+    text-align: center;
+}
+
+th {
+    background-color: #b30000;
+    color: black;
+}
+
+/* Login container */
+.login-container {
+    max-width: 400px;
+}
+
+

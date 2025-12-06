@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Attendance Check-In</title>
+    <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+
+<header>Attendance Check-In</header>
+
+<nav>
+    <a href="/">Login</a>
+    <a href="/dashboard">Dashboard</a>
+    <a href="/events">Events</a>
+    <a href="/attendance-page">Attendance</a>
+    <a href="/points">Points</a>
+</nav>
+
+<div class="content">
+    <h2>Event Check-In</h2>
+    <p class="subtitle">
+        Brothers enter your first and last name. The submission will be saved and logged for your attendance.
+    </p>
+
+    <form id="attendanceForm">
+        <label>First Name</label>
+        <input type="text" id="first" placeholder="e.g. Robertson">
+
+        <label>Last Name</label>
+        <input type="text" id="last" placeholder="e.g. Howard">
+
+        <button type="submit">Submit Attendance</button>
+    </form>
+
+    <p id="resultMessage"></p>
+</div>
+
+<script src="/js/attendance.js"></script>
+
+</body>
+</html>
